@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:04:19Z",
+  "updatedAt": "2026-12-29T20:31:25Z",
   "prices": [
     {
       "restaurant": "pardos",
@@ -35,7 +35,7 @@
       "productName": "1/4 Pollo (Pecho)",
       "price": 31.0,
       "currency": "PEN",
-      "scrapedAt": "2026-12-28T23:04:19Z",
+      "scrapedAt": "2026-12-29T20:31:25Z",
       "sourceUrl": "https://www.primoschickenbar.pe/carta"
     },
     {
@@ -44,7 +44,7 @@
       "productName": "1/2 Pollo",
       "price": 49.0,
       "currency": "PEN",
-      "scrapedAt": "2026-12-28T23:04:19Z",
+      "scrapedAt": "2026-12-29T20:31:25Z",
       "sourceUrl": "https://www.primoschickenbar.pe/carta"
     },
     {
@@ -62,7 +62,7 @@
       "productName": "1/4 DÚO PERFECTO",
       "price": 29.9,
       "currency": "PEN",
-      "scrapedAt": "2026-12-28T23:04:19Z",
+      "scrapedAt": "2026-12-29T20:31:25Z",
       "sourceUrl": "https://www.tori.pe/carta-delivery"
     },
     {
@@ -71,7 +71,7 @@
       "productName": "1/2 DÚO PERFECTO",
       "price": 44.9,
       "currency": "PEN",
-      "scrapedAt": "2026-12-28T23:04:19Z",
+      "scrapedAt": "2026-12-29T20:31:25Z",
       "sourceUrl": "https://www.tori.pe/carta-delivery"
     },
     {
@@ -80,7 +80,7 @@
       "productName": "POLLO TORI",
       "price": 58.9,
       "currency": "PEN",
-      "scrapedAt": "2026-12-28T23:04:19Z",
+      "scrapedAt": "2026-12-29T20:31:25Z",
       "sourceUrl": "https://www.tori.pe/carta-delivery"
     },
     {
